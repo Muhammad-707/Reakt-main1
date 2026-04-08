@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.top {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 14px 0;
+}
+
+select, input {
+  border: none;
+  outline: none;
+}
+
+.main {
+  background-color: #F3F8FF;
+  height: 768px;
+}
+
+.m1 {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  margin: 300px 0 0 550px;
+  row-gap: 20px;
+  text-align: center;
+  font-size: 22px;
+}
+
+.m1 button {
+  margin-left: 110px;
+}
+
+.img2 {
+  position: absolute;
+}
+.img3 {
+  position: absolute;
+  margin: 0 0 0 550px;
+}
+.img4 {
+  position: absolute;
+  margin: 0 0 0 1343px;
+}
+.img5 {
+  position: absolute;
+  margin: 330px 0 0 1312px;
+}
+.img6 {
+  position: absolute;
+  margin: 580px 0 0 550px;
+}
+.img7 {
+  position: absolute;
+  margin: 596px 0 0 0px;
+}
+.img8 {
+  position: absolute;
+  margin: 260px 0 0 50px;
+}
+
+.main2 {
+  margin: 100px 120px;
+}
+
+.m2 {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.main3 {
+  margin: 100px 120px;
+}
+
+.m3 {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.main4 {
+  margin: 100px 0;
+  background-color: #FEC33E;
+  padding: 100px 0 0 0;
+}
+
+.m4 {
+  margin: 0 120px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.main5 {
+  margin: 100px 120px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+
+hr {
+  margin: 0 120px;
+}
+
+.main6 {
+  margin: 100px 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.m6 {
+  display: flex;
+  gap: 40px;
+}
+
+.m61 {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+
+.main7 {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  margin: 100px 120px;
+}
+
+.main8 {
+  background-color: #0A61F7;
+  color: white;
+  margin: 100px 0 0 0;
+  padding: 100px 0;
+}
+
+.m8 {
+  margin: 0 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.m81 {
+  background-color: white;
+  color: black;
+  padding: 40px 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+
+.m81 input{
+  border: 1px solid #575757;
+  padding: 10px;
+}
+
+.main9 {
+  padding: 100px 0;
+}
+
+.m9 {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 120px;
+}
+.m91 {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 120px;
+}
